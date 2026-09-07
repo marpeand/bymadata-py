@@ -1,1 +1,1 @@
-# openbymadata-py
+# bymadata-py
